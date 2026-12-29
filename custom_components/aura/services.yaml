@@ -1,0 +1,10 @@
+correct_state:
+  target:
+    entity:
+      integration: aura
+      domain: light
+  fields:
+    is_on:
+      required: true
+      selector:
+        boolean:

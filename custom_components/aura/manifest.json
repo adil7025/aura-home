@@ -1,0 +1,14 @@
+{
+  "domain": "aura",
+  "name": "Aura",
+  "after_dependencies": ["button", "light", "scene", "switch", "tuya"],
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": ["frontend", "http", "panel_custom", "websocket_api"],
+  "documentation": "https://automatewithaura.com",
+  "integration_type": "service",
+  "iot_class": "assumed_state",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.1.1"
+}

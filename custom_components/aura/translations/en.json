@@ -1,0 +1,132 @@
+{
+  "config": {
+    "step": {
+      "light": {
+        "title": "Remote-controlled light",
+        "description": "Pick the scenes that press the buttons of the light's remote. Leave everything empty if you have no such light.",
+        "data": {
+          "light_toggle": "On and off",
+          "light_brighter": "Brighter",
+          "light_dimmer": "Dimmer",
+          "light_colour": "Change colour",
+          "light_steps": "Brightness steps"
+        },
+        "data_description": {
+          "light_steps": "How many brightness levels the light has. Put it at its dimmest, count the presses of Brighter until it is at full, and add 1."
+        }
+      },
+      "fan": {
+        "title": "Remote-controlled fan",
+        "description": "Pick the scenes that press the buttons of the fan's remote. A fan needs at least On and Off.",
+        "data": {
+          "fan_on": "Fan on",
+          "fan_off": "Fan off",
+          "fan_medium": "Medium speed",
+          "fan_high": "High speed",
+          "fan_swing": "Swing",
+          "all_off": "Everything off"
+        },
+        "data_description": {
+          "all_off": "A button that turns off this fan and the remote-controlled light together."
+        }
+      },
+      "lights": {
+        "title": "Other lights",
+        "description": "Pick the lights, and the switches that run a light, to show in Aura.",
+        "data": {
+          "lights": "Lights and light switches"
+        }
+      },
+      "names": {
+        "title": "Names",
+        "description": "Choose the name that Aura shows for each light. Lights whose names only differ in the number at the end are shown together."
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "light": {
+        "title": "Remote-controlled light",
+        "description": "Pick the scenes that press the buttons of the light's remote. Leave everything empty if you have no such light.",
+        "data": {
+          "light_toggle": "On and off",
+          "light_brighter": "Brighter",
+          "light_dimmer": "Dimmer",
+          "light_colour": "Change colour",
+          "light_steps": "Brightness steps"
+        },
+        "data_description": {
+          "light_steps": "How many brightness levels the light has. Put it at its dimmest, count the presses of Brighter until it is at full, and add 1."
+        }
+      },
+      "fan": {
+        "title": "Remote-controlled fan",
+        "description": "Pick the scenes that press the buttons of the fan's remote. A fan needs at least On and Off.",
+        "data": {
+          "fan_on": "Fan on",
+          "fan_off": "Fan off",
+          "fan_medium": "Medium speed",
+          "fan_high": "High speed",
+          "fan_swing": "Swing",
+          "all_off": "Everything off"
+        },
+        "data_description": {
+          "all_off": "A button that turns off this fan and the remote-controlled light together."
+        }
+      },
+      "lights": {
+        "title": "Other lights",
+        "description": "Pick the lights, and the switches that run a light, to show in Aura.",
+        "data": {
+          "lights": "Lights and light switches"
+        }
+      },
+      "names": {
+        "title": "Names",
+        "description": "Choose the name that Aura shows for each light. Lights whose names only differ in the number at the end are shown together."
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "all_off": {
+        "name": "All off"
+      },
+      "change_colour": {
+        "name": "Change colour"
+      }
+    },
+    "fan": {
+      "fan": {
+        "name": "Fan"
+      }
+    },
+    "light": {
+      "dimmable_light": {
+        "name": "Dimmable light"
+      }
+    },
+    "select": {
+      "living_mode": {
+        "name": "Living mode"
+      }
+    }
+  },
+  "exceptions": {
+    "scene_unavailable": {
+      "message": "The scene {scene} is not available, so Aura could not press that button."
+    }
+  },
+  "services": {
+    "correct_state": {
+      "name": "Correct state",
+      "description": "Tells Aura whether the remote-controlled light is really on, without sending anything to it.",
+      "fields": {
+        "is_on": {
+          "name": "Is on",
+          "description": "Whether the real light is on."
+        }
+      }
+    }
+  }
+}

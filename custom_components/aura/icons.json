@@ -1,0 +1,11 @@
+{
+  "entity": {
+    "button": {
+      "all_off": { "default": "mdi:power" },
+      "change_colour": { "default": "mdi:palette" }
+    },
+    "light": { "dimmable_light": { "default": "mdi:ceiling-light" } },
+    "select": { "living_mode": { "default": "mdi:home-heart" } }
+  },
+  "services": { "correct_state": { "service": "mdi:lightbulb-question" } }
+}
